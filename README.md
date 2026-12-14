@@ -49,11 +49,11 @@ Actively applying to AI/ML & platform engineering roles — open to launch 🚀
 
 <div align="center">
 
-<a href="https://github.com/kvijay0611/ecg-arrhythmia-classifier">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kvijay0611&repo=ecg-arrhythmia-classifier&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/kvijay0611/advanced-diabetes-prediction">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kvijay0611&repo=advanced-diabetes-prediction&theme=tokyonight&hide_border=true" />
 </a>
 
-**ECG Arrhythmia Classifier** — a 1D CNN for automated arrhythmia detection with Grad-CAM explainability, containerized and deployed on [Hugging Face Spaces 🤗](https://huggingface.co/spaces/kvijay1911/ecg-arrhythmia-classifier).
+**Advanced Diabetes Prediction System** — predicts diabetes risk from clinical and lifestyle data with a React UI and real-time inference on [AWS SageMaker](https://github.com/kvijay0611/advanced-diabetes-prediction).
 
 </div>
 
